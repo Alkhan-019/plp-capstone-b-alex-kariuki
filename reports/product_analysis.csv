@@ -1,0 +1,6 @@
+product,successful_transactions,total_value_kes,average_transaction_kes,value_share_pct
+Send Money,16257,17964149.31,1105.01,37.11
+Airtime,13035,14299450.24,1097.0,29.54
+Bill Pay,7998,8824203.91,1103.3,18.23
+Merchant Pay,6645,7324435.85,1102.25,15.13
+Unknown,1,78.78,78.78,0.0

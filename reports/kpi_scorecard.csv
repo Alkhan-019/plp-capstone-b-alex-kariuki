@@ -1,0 +1,12 @@
+KPI,Value,Definition
+Registered Customers,6000.0,Unique registered customers
+Active Customers,5996.0,Customers with at least one successful transaction
+Active Customer Rate,99.93,Active customers divided by registered customers
+Total Transactions,49964.0,All recorded transactions
+Successful Transactions,43936.0,Transactions with Successful status
+Transaction Success Rate,87.94,Successful transactions divided by all transactions
+Failed Transactions,3936.0,Transactions with Failed status
+Reversed Transactions,2091.0,Transactions with Reversed status
+30-Day Activation Rate,65.33,Customers marked activated within 30 days
+Total Successful Transaction Value (KES),48412318.09,Sum of successful transaction amounts
+Average Successful Transaction Value (KES),1101.88,Mean amount of successful transactions

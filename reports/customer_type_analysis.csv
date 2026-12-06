@@ -1,0 +1,3 @@
+customer_type,active_customers,successful_transactions,total_value_kes,average_transaction_kes,value_share_pct
+Individual,4872,35618,39344617.46,1104.63,81.27
+Small Business,1124,8318,9067700.63,1090.13,18.73

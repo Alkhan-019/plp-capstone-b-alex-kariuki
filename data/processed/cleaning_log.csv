@@ -1,0 +1,25 @@
+dataset,dimension,operation,rows_before,rows_after,rows_removed,rows_corrected,rows_affected,reason
+users,Uniqueness,Remove duplicate customer IDs,6000,6000,0,0,0,Each customer must have one unique profile.
+users,Completeness,Remove missing customer IDs,6000,6000,0,0,0,Customer IDs are required for linking datasets.
+users,Validity,Parse and remove invalid signup dates,6000,6000,0,0,0,Signup dates must be valid dates.
+users,Timeliness,Check signup reporting period,6000,6000,0,0,0,Signup dates must fall within 2025.
+users,Completeness,Fill missing counties,6000,6000,0,30,30,Filled 30 missing counties with Unknown.
+users,Validity,Standardise county categories,6000,6000,0,0,0,Replaced 0 invalid county values.
+users,Consistency,Standardise acquisition channels,6000,6000,0,1,1,Replaced 1 missing or invalid values.
+users,Consistency,Standardise customer types,6000,6000,0,0,0,Replaced 0 missing or invalid values.
+transactions,Uniqueness,Remove duplicate transaction IDs,50025,50000,25,0,25,Each transaction must have one unique ID.
+transactions,Completeness,Remove missing customer references,50000,49980,20,0,20,Transactions must reference a customer.
+transactions,Accuracy,Validate customer references,49980,49980,0,0,0,Transactions must link to existing customers.
+transactions,Validity,Parse transaction dates,49980,49979,1,0,1,Invalid date strings are removed.
+transactions,Timeliness,Validate transaction reporting period,49979,49979,0,0,0,Transactions must fall within 2025.
+transactions,Accuracy,Check transaction dates against signup dates,49979,49979,0,0,0,Transactions cannot precede customer signup.
+transactions,Validity,Remove invalid transaction amounts,49979,49964,15,0,15,Transaction amounts must be positive numbers.
+transactions,Consistency,Standardise product categories,49964,49964,0,1,1,Replaced 1 missing or invalid values.
+transactions,Consistency,Standardise transaction statuses,49964,49964,0,1,1,Replaced 1 missing or invalid values.
+transactions,Consistency,Standardise transaction channels,49964,49964,0,0,0,Replaced 0 missing or invalid values.
+onboarding,Uniqueness,Remove duplicate onboarding records,6000,6000,0,0,0,Each customer should have one onboarding record.
+onboarding,Completeness,Remove missing customer IDs,6000,6000,0,0,0,Customer IDs are required.
+onboarding,Accuracy,Validate onboarding customer references,6000,6000,0,0,0,Onboarding records must link to existing customers.
+onboarding,Completeness,Standardise onboarding methods,6000,6000,0,1,1,Replaced 1 missing or invalid values.
+onboarding,Validity,Validate activation flags,6000,6000,0,0,0,Activation values must be Boolean.
+onboarding,Consistency,Standardise onboarding completion,6000,6000,0,1,1,Replaced 1 missing or invalid values.
