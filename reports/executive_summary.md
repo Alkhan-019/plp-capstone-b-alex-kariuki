@@ -46,13 +46,23 @@ The analysis uses synthetic customer, transaction and onboarding records. It doe
 - Retention estimates varied across signup cohorts.
 - December's cohort has no subsequent month in the dataset and is therefore excluded from Month 1 retention.
 
+
 ## 3. Statistical Analysis
 
-A chi-square test of independence was conducted to examine the association between onboarding method and 30-day activation.
+A chi-square test of independence was conducted to examine the relationship between onboarding method and 30-day customer activation.
 
-The test results are reported in the accompanying analysis notebook and statistical results CSV.
+The test produced the following results:
 
-This is an observational analysis. A statistical association does not establish that onboarding method causes activation differences.
+- Chi-square statistic: 57.002
+- Degrees of freedom: 2
+- P-value: 4.19 × 10⁻¹³
+- Cramér's V: 0.0975
+
+The results indicate a statistically significant association between onboarding method and 30-day activation (p < 0.05). However, the Cramér's V value indicates that the association is weak in magnitude.
+
+This suggests that activation rates differ across onboarding methods, although onboarding method alone is unlikely to explain most differences in customer activation.
+
+This is an observational analysis. Statistical association does not establish causation.
 
 ## 4. Recommendations
 
